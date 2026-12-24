@@ -1,0 +1,18 @@
+{
+  "name": "ORION STORE",
+  "short_name": "ORION",
+  "description": "متجر التطبيقات الحصري — أزرق سماوي وأسود مع حماية فائقة وتجربة APK أصلية",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#04060A",
+  "theme_color": "#04060A",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": [
+    {
+      "src": "/assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

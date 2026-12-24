@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" fill="none">
+  <defs>
+    <linearGradient id="orBg" x1="0" y1="0" x2="180" y2="180" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F1724"/>
+      <stop offset="55%" stop-color="#070B12"/>
+      <stop offset="100%" stop-color="#030508"/>
+    </linearGradient>
+    <linearGradient id="orBlue" x1="20" y1="20" x2="160" y2="160" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#BAE6FD"/>
+      <stop offset="45%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <filter id="orGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="5.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="180" height="180" rx="44" fill="url(#orBg)"/>
+  <rect x="3" y="3" width="174" height="174" rx="41" stroke="url(#orBlue)" stroke-width="3" stroke-opacity="0.88"/>
+  <!-- Outer Orbital Ring -->
+  <circle cx="90" cy="90" r="46" stroke="url(#orBlue)" stroke-width="11" filter="url(#orGlow)"/>
+  <!-- Inner Star Core -->
+  <path d="M90 62L97.5 82.5L118 90L97.5 97.5L90 118L82.5 97.5L62 90L82.5 82.5L90 62Z" fill="#F8FAFC"/>
+  <!-- Satellite Dot -->
+  <circle cx="134" cy="48" r="7" fill="#7DD3FC" filter="url(#orGlow)"/>
+</svg>
